@@ -1,0 +1,49 @@
+/* Fichier : css/components/cards.css */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 60px;
+}
+
+.card {
+  flex: 1 1 270px;
+  max-width: 320px;
+  background: #070b1c;
+  border-radius: 18px;
+  padding: 22px 18px;
+  text-align: left;
+  transition: 0.25s ease-in-out;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #ffd54a;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #c2c7e8;
+}

@@ -1,0 +1,46 @@
+/* Fichier : css/components/portfolio.css */
+
+.portfolio {
+  background: #040716;
+  padding: 50px 0 70px;
+}
+
+.portfolio h2 {
+  margin-top: 0;
+}
+
+.portfolio-text {
+  max-width: 640px;
+  margin: 0 auto 30px;
+  font-size: 0.96rem;
+  line-height: 1.7;
+  text-align: center;
+  color: #c2c7e8;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.portfolio-item {
+  background: #070b1c;
+  border-radius: 18px;
+  padding: 14px 14px 18px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.portfolio-item img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.portfolio-item span {
+  font-size: 0.9rem;
+  color: #e1e4ff;
+}

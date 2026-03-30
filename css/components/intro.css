@@ -1,0 +1,28 @@
+/* Fichier : css/components/intro.css */
+
+.section-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding: 50px 0 10px;
+}
+
+.section-intro .intro-text h2 {
+  margin-top: 0;
+  text-align: left;
+}
+
+.section-intro .intro-text p {
+  margin: 0 0 14px;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #c2c7e8;
+}
+
+.section-intro .intro-visual img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+  object-fit: cover;
+}
